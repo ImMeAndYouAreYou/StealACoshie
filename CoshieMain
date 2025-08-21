@@ -1,0 +1,81 @@
+{
+  "name": "Steal A Tiktoker Hub",
+  "description": "Professional Discord layout for Steal A Tiktoker community",
+  "version": 1,
+  "channels": [
+    {
+      "name": "📌 Info",
+      "type": "category"
+    },
+    {"name": "❓・info","type": "text","parent": "📌 Info"},
+    {"name": "📜・rules","type": "text","parent": "📌 Info"},
+    {"name": "🏷️・roles","type": "text","parent": "📌 Info"},
+    {"name": "✅・verify","type": "text","parent": "📌 Info"},
+    {"name": "🎟️・support-tickets","type": "text","parent": "📌 Info"},
+
+    {
+      "name": "📢 Announcements",
+      "type": "category"
+    },
+    {"name": "📢・announcements","type": "text","parent": "📢 Announcements"},
+    {"name": "📣・community-shouts","type": "text","parent": "📢 Announcements"},
+    {"name": "🛠️・dev-updates","type": "text","parent": "📢 Announcements"},
+    {"name": "👀・leaks","type": "text","parent": "📢 Announcements"},
+    {"name": "🎥・videos","type": "text","parent": "📢 Announcements"},
+    {"name": "🌟・boosters","type": "text","parent": "📢 Announcements"},
+    {"name": "🎉・giveaways","type": "text","parent": "📢 Announcements"},
+
+    {
+      "name": "💬 Community",
+      "type": "category"
+    },
+    {"name": "💬・general","type": "text","parent": "💬 Community"},
+    {"name": "🎭・off-topic","type": "text","parent": "💬 Community"},
+    {"name": "🖼️・media","type": "text","parent": "💬 Community"},
+    {"name": "⭐・star-board","type": "text","parent": "💬 Community"},
+    {"name": "💡・suggestions","type": "text","parent": "💬 Community"},
+    {"name": "💬・voice","type": "voice","parent": "💬 Community"},
+
+    {
+      "name": "🎮 Game Hub",
+      "type": "category"
+    },
+    {"name": "🙌・tiktoker-gen","type": "text","parent": "🎮 Game Hub"},
+    {"name": "🔎・looking-for","type": "text","parent": "🎮 Game Hub"},
+    {"name": "💱・trading","type": "text","parent": "🎮 Game Hub"},
+    {"name": "📸・game-media","type": "text","parent": "🎮 Game Hub"},
+    {"name": "🏡・flex-your-plot","type": "text","parent": "🎮 Game Hub"},
+    {"name": "📝・vouchs","type": "text","parent": "🎮 Game Hub"},
+    {"name": "❓・game-questions","type": "text","parent": "🎮 Game Hub"},
+    {"name": "🎮・voice","type": "voice","parent": "🎮 Game Hub"},
+
+    {
+      "name": "🎬 Content Creators",
+      "type": "category"
+    },
+    {"name": "🎥・creator-videos","type": "text","parent": "🎬 Content Creators"},
+    {"name": "📸・creator-shorts","type": "text","parent": "🎬 Content Creators"},
+    {"name": "💬・creator-chat","type": "text","parent": "🎬 Content Creators"},
+    {"name": "📨・creator-applications","type": "text","parent": "🎬 Content Creators"},
+    {"name": "🎬・voice","type": "voice","parent": "🎬 Content Creators"},
+
+    {
+      "name": "🤖 Bot Zone",
+      "type": "category"
+    },
+    {"name": "🤖・bot-commands","type": "text","parent": "🤖 Bot Zone"},
+    {"name": "🎮・games","type": "text","parent": "🤖 Bot Zone"},
+    {"name": "📊・public-polls","type": "text","parent": "🤖 Bot Zone"},
+    {"name": "📝・patch-notes","type": "text","parent": "🤖 Bot Zone"},
+    {"name": "🤖・voice","type": "voice","parent": "🤖 Bot Zone"},
+
+    {
+      "name": "🛠️ Staff",
+      "type": "category"
+    },
+    {"name": "🔒・staff-chat","type": "text","parent": "🛠️ Staff"},
+    {"name": "🚨・reports","type": "text","parent": "🛠️ Staff"},
+    {"name": "📋・staff-logs","type": "text","parent": "🛠️ Staff"},
+    {"name": "🛠️・voice","type": "voice","parent": "🛠️ Staff"}
+  ]
+}
